@@ -1,6 +1,24 @@
 Spamr does not yet have an official app for Windows (one is coming soon).  If you still want to use the software on Windows, you'll need to run the terminal version of the software through Python.   First, you'll need to download, and run Python 3.7-3.10 (https://python.org).   
 Then, download a Python editor.   Once you've opened it, paste this code in:  
-<script src="https://gist.github.com/jaiveertalwar/b5f89b0007e67db0d83b39d5e9b3de37.js"></script>
+
+`import pyautogui`
+`import time`
+
+`msg = input("Enter the message to be spammed")`
+`n = input("How many times to spam?")`
+
+`print("Sending in")`
+
+`count = 5`
+`while(count != 0):`
+	`print(count)`
+	`time.sleep(1)`
+	`count -= 1`
+
+`print("Initiating send")`
+
+`for i in range(0,int(n)):`
+	`pyautogui.typewrite(msg + '\n')`
 
 Once you have the code, run these commands in terminal. 
 `pip3 install pyautogui `
